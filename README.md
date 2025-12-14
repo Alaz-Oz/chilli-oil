@@ -7,7 +7,7 @@
 
 Area:
 
-1. Repository
+1. Working Area
     |
 (copy operation) : git add
     |
@@ -17,7 +17,7 @@ Area:
 (move operation) : git commit
     |
     V
-3. Commit Area
+3. Repository
 
 
 
@@ -26,17 +26,26 @@ Area:
 Creates git Database
 
 ## git status
-Shows status of Repository & Staging Area
+Shows status of **Working Directory** & Staging Area
 
 ## git log
 Shows commits/record in the git database
 
 ## git add
-Repository -> Staging Area
+**Working Area** -> Staging Area
 
 ## git commit
 ## git commit -m "<message>"
 Creates record/commit from all the files in the staging area.
+
+
+For Day 2
+---
+
+- HEAD
+
+
+
 
 ## git checkout
 
@@ -44,18 +53,30 @@ Creates record/commit from all the files in the staging area.
 
 
 
-git add
-git commit
-git pull
-git push
-git init
-git log
-git status
+## git branch
+## git clone
+## git remote
+## git push
+## git pull
+## git config
+
+
+- [x] git add
+- [x] git commit
+- [x] git init
+- [x] git log
+- [x] git status
+
 git checkout
-git reset
-git config
 git branch
+git config
 git clone
+git push
+git pull
+git stash
+git reset
 git merge
 git rebase
-git stash
+
+git remote
+git fetch
