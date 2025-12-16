@@ -95,6 +95,7 @@ Day 4
 ## git push --set-upstream <remote-name> <branch>
 shorthand notation:
 git push -u idli main
+## git push
 
 ## git stash
 - It is a stack data structure
@@ -103,14 +104,10 @@ git push -u idli main
 Shows what is in the stash
 
 
-git push
-
-
 git reset
 
 
 
-## git push
 
 
 ## git config
