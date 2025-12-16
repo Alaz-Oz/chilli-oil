@@ -72,12 +72,53 @@ Creates a ditto of a repository from another location.
 ///////
 git only tracks file that we want it to
 
+Day 3
+---
+
+local: Self / own device
+
+remote: Cloud / Server
 
 
-## git remote
+## git remote add <remote-name> <url>
+## git remote show
+## git remote show <remote-name>
+
+## git push --set-upstream <remote-name> <branch>
+
+
+
+
+Day 4
+---
+
+## git push --set-upstream <remote-name> <branch>
+shorthand notation:
+git push -u idli main
+
+## git stash
+- It is a stack data structure
+
+## git stash list
+Shows what is in the stash
+
+
+git push
+
+
+git reset
+
+
+
 ## git push
-## git pull
+
+
 ## git config
+
+
+-----
+
+## git pull
 
 
 - [x] git add
