@@ -108,6 +108,7 @@ Shows what is in the stash
 ## git reset <commit/branch>
 Moves branch to designated place
 
+Orphan commit
 
 
 
