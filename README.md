@@ -98,13 +98,15 @@ git push -u idli main
 ## git push
 
 ## git stash
-- It is a stack data structure
+Moves all working directory changes to a stash
+- Stash is a stack data structure.
 
 ## git stash list
 Shows what is in the stash
 
 
-git reset
+## git reset <commit/branch>
+Moves branch to designated place
 
 
 
