@@ -112,6 +112,7 @@ Orphan commit
 Commit not accessible by any branch
 (because it exist in the future)
 
+Day 5
 -----
 
 ## git blame <file-path>
@@ -133,12 +134,18 @@ Local config will take priority
 Shows global that has different value than its default
 
 ## git config --list
-Shows globals and 
+Shows combined list
+
+--global
+Global only
+
+--local
+Local only
 
 
-WeatherApp 
 
-CalendarApp 
+---
+
 
 ## git pull
 
