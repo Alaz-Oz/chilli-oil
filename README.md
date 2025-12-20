@@ -109,16 +109,40 @@ Shows what is in the stash
 Moves branch to designated place
 
 Orphan commit
-
-
-
-
-## git config
-
+Commit not accessible by any branch
+(because it exist in the future)
 
 -----
 
+## git blame <file-path>
+Shows the blame for the file
+## git blame -L <start>,<end> <file-path>
+Shows blame for only the line range specified
+
+## git config
+
+// Global configuration
+user.name = "Afroz"
+
+// Repo/Local configuration
+user.name = "Bakra"
+
+Local config will take priority
+
+## git config --list --global
+Shows global that has different value than its default
+
+## git config --list
+Shows globals and 
+
+
+WeatherApp 
+
+CalendarApp 
+
 ## git pull
+
+
 
 
 - [x] git add
@@ -127,18 +151,18 @@ Orphan commit
 - [x] git log
 - [x] git status
 
-git checkout
-git branch
-git config
-git clone
-git push
-git pull
-git stash
-git reset
-git merge
-git rebase
-git reflog
+- [x] git checkout
+- [x] git branch
+- [ ] git config
+- [x] git clone
+- [x] git push
+- [ ] git pull
+- [x] git stash
+- [-] git reset
+- [ ] git merge
+- [ ] git rebase
+- [ ] git reflog
 
-git remote
-git fetch
-git blame
+- [x] git remote
+- [ ] git fetch
+- [x] git blame
