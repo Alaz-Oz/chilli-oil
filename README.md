@@ -160,10 +160,11 @@ Local only
 
 - [x] git checkout
 - [x] git branch
-- [ ] git config
+- [x] git config
 - [x] git clone
 - [x] git push
 - [ ] git pull
+- [ ] git fetch
 - [x] git stash
 - [-] git reset
 - [ ] git merge
@@ -171,5 +172,4 @@ Local only
 - [ ] git reflog
 
 - [x] git remote
-- [ ] git fetch
 - [x] git blame
