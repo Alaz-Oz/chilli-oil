@@ -148,7 +148,10 @@ Local only
 
 
 ## git pull
+Download + git reset thatbranch
 
+## git fetch
+Donloads only
 
 
 
@@ -163,13 +166,13 @@ Local only
 - [x] git config
 - [x] git clone
 - [x] git push
-- [ ] git pull
-- [ ] git fetch
+- [x] git pull
+- [x] git fetch
 - [x] git stash
 - [-] git reset
 - [ ] git merge
 - [ ] git rebase
-- [ ] git reflog
+- [x] git reflog
 
 - [x] git remote
 - [x] git blame
